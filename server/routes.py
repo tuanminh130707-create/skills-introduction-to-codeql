@@ -13,9 +13,7 @@ def index():
 
     if name:
         cursor.execute(
- "SELECT * FROM books WHERE name LIKE '%" + name + "%'"        )
-        books = [Book(*row) for row in cursor]
-
+"SELECT * FROM books WHERE name LIKE '%" + name + "%'"
     elif author:
         cursor.execute(
             "SELECT * FROM books WHERE author LIKE %s", author
